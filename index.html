@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>CHICANO-MD | Pairing</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <div class="brand"><span class="logo">CM</span><div><h1>CHICANO-MD</h1><p>WhatsApp Multi-Device Bot</p></div></div>
+    <div class="status"><span id="dot"></span><span id="statusText">Vérification du serveur…</span></div>
+    <label for="secret">Clé d’accès du site</label>
+    <input id="secret" type="password" placeholder="Clé configurée sur le serveur" autocomplete="off">
+    <label for="phone">Numéro WhatsApp</label>
+    <input id="phone" type="tel" inputmode="numeric" placeholder="2250700000000">
+    <button id="generate">Générer le code de pairing</button>
+    <section id="result" class="result hidden">
+      <p>Ton code de pairing</p>
+      <div id="code" class="code">--------</div>
+      <p id="timer">Expire dans 60 secondes (affichage du site)</p>
+      <p class="hint">Sur ton téléphone : WhatsApp → Appareils connectés → Connecter un appareil → Connecter avec un numéro de téléphone.</p>
+    </section>
+    <p id="message" class="message" role="status"></p>
+    <footer>Génère un code uniquement pour ton propre compte. Ne le partage avec personne.</footer>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
